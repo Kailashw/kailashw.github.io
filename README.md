@@ -1,4 +1,4 @@
-# Kailash Walldoddi - Personal Portfolio
+# Kailas Walldoddi - Personal Portfolio
 
 Welcome to my personal portfolio website, built using **Next.js 13+**! This project showcases my work, skills, and experience as a **Senior Software Engineer**. It features a clean, modern design with support for **light and dark mode**.
 

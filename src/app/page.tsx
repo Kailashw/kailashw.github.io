@@ -1,4 +1,6 @@
 "use client";
+import Credentials from "@/components/credentials";
+import Experience from "@/components/experience";
 import Footer from "@/components/footer";
 import Header from "@/components/headers";
 import ProfileCard from "@/components/profileCard";
@@ -18,10 +20,10 @@ export default function Home() {
       }`}
     >
       <Head>
-        <title>Kailas Walldoddi | Developer</title>
+        <title>Kailas Walldoddi | Senior Software Engineer</title>
         <meta
           name="Kailas Walldoddi"
-          content="Python | LLM | React JS | Node JS| Nest JS | Next JS | Cloud | AWS | Azure | GCP | Docker | Fast API | Flask | Express JS | Mongo DB | Postgres"
+          content="Senior Software Engineer | GenAI | NodeJS | Python | AWS | Micro Services | Scalable Systems"
           key="Python', 'LLM', 'React JS', 'Node JS| Nest JS', 'Next JS', 'Cloud', 'AWS', 'Azure', 'GCP', 'Docker', 'Fast API', 'Flask', 'Express JS', 'Mongo DB', 'Postgres"
         />
       </Head>
@@ -29,6 +31,8 @@ export default function Home() {
       <main className="container mx-auto px-4 py-20">
         <ProfileCard />
         <TechStack />
+        <Experience />
+        <Credentials />
         <Quotes />
       </main>
       <Footer />

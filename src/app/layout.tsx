@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Kailas Walldoddi",
+  title: "Kailas Walldoddi | Senior Software Engineer",
   description:
-    "Python | LLM | React JS | Node JS| Nest JS | Next JS | Cloud | AWS | Azure | GCP | Docker | Fast API | Flask | Express JS | Mongo DB | Postgres",
+    "Senior Software Engineer in Dubai building AI-powered products and scalable systems. GenAI | NodeJS | NestJS | Python | AWS | Micro Services | PostgreSQL",
 };
 
 export default function RootLayout({
